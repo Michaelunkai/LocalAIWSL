@@ -1,0 +1,23 @@
+# Generated runtime artifacts
+reports/
+agent-runs/
+*.log
+*.pid
+*.tmp
+
+# Large model/build files must not be committed
+*.gguf
+*.safetensors
+*.bin
+build/
+build-*/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
